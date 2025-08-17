@@ -4,7 +4,7 @@ This document guides you on how to create an initialize a Spotify provider. User
 
 Spotify requires an API Application to be able to use their API. For this, you'll need to navigate to their [developer dashboard](https://developer.spotify.com/dashboard).
 
-<img width="1900" height="440" alt="image" src="https://github.com/user-attachments/assets/ff846fb8-57d8-4be6-a796-403a71258220" />
+<img alt="image" src="https://github.com/user-attachments/assets/ff846fb8-57d8-4be6-a796-403a71258220" />
 
 Next, you'll click `Create app`, then fill out the following information
 
@@ -13,7 +13,7 @@ Next, you'll click `Create app`, then fill out the following information
 > + `Redirect URIs` **MUST** contain `http://127.0.0.1:1643/callback`
 > + `Web API` **MUST** be selected
 
-<img width="1887" height="951" alt="image" src="https://github.com/user-attachments/assets/52d0d92b-4b3d-43d2-a466-a64332c2d6ba" />
+<img alt="image" src="https://github.com/user-attachments/assets/52d0d92b-4b3d-43d2-a466-a64332c2d6ba" />
 
 After you create your application, you will be directed to it's basic information page. From there, you will need the `Client ID` to continue forward.
 
