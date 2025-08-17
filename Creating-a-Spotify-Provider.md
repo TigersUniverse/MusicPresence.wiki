@@ -31,8 +31,8 @@ You will need to do the following to start proper initialization
 
 1. Create and Load [MusicSettings](https://github.com/TigersUniverse/MusicPresence/wiki/Manage-MusicSettings)
 2. Check if the user has already authenticated with Spotify (SpotifyAccessToken)
-  + If not, ask for their Client ID and Authenticate
-  + If so, Authenticate the AccessToken
+    + If not, ask for their Client ID and Authenticate
+    + If so, Authenticate the AccessToken
 
 Below shows what the workflow would look like using the DefaultMusicSettings.
 
