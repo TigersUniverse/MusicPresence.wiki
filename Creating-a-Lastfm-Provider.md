@@ -27,6 +27,10 @@ You will need to do the following to start proper initialization
     + If not, ask for their Client ID and Authenticate
     + If so, Authenticate the AccessToken
 
+> [!CAUTION]
+>
+> **NEVER** store the Username or Password. It is NOT necessary!
+
 Below shows what the workflow would look like using the DefaultMusicSettings.
 
 ```cs
