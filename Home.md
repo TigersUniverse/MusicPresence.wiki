@@ -11,3 +11,4 @@ All of the documents above contain information for users on how to setup provide
 ## Developing
 
 + [Creating and Managing MusicSettings](https://github.com/TigersUniverse/MusicPresence/wiki/Manage-MusicSettings)
++ [Creating a Custom Provider](https://github.com/TigersUniverse/MusicPresence/wiki/Writing-a-Custom-Provider)
