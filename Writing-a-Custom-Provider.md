@@ -295,7 +295,7 @@ public class RestProvider : IMusicProvider
     public async void Skip() => await client.GetAsync($"api/skip/{token}");
 
     // Send our Rewind command with our token
-    public void Rewind() => await client.GetAsync($"api/rewind/{token}");
+    public async void Rewind() => await client.GetAsync($"api/rewind/{token}");
 
     public async void UpdateStatus()
     {
@@ -421,7 +421,7 @@ public class RestProvider : IMusicProvider
     public async void Skip() => await client.GetAsync($"api/skip/{token}");
 
     // Send our Rewind command with our token
-    public void Rewind() => await client.GetAsync($"api/rewind/{token}");
+    public async void Rewind() => await client.GetAsync($"api/rewind/{token}");
 
     public async void UpdateStatus()
     {
