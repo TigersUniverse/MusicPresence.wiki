@@ -16,7 +16,7 @@ Now, with the API key and Shared secret, you can continue to create the provider
 
 ## If you are a User
 
-Simply enter your Username and Password whenever prompted. You shouldn't need to enter it again for a while after you enter it once.
+Simply enter your API key, Shared Secret, Username, and Password whenever prompted. You shouldn't need to enter it again for a while after you enter it once.
 
 ## If you are a Developer
 
